@@ -1,3 +1,7 @@
 https://github.com/Andyyyy64/whichllm
 
 The github repo for helping you find the best fitting local models for your machine.
+Download LM studio from this website  -  https://lmstudio.ai/
+Sign into the Bionic.exe app with either google or Huggingface.
+Download models from inside the agent, make sure to download the correct version. Setup the agent accordingly and to your needs.
+Bionix will tell you about how compatible the model is with your system.
